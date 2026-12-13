@@ -3402,5 +3402,28 @@
       "CNPJ": 0,
       "IM": 11
     }
+  },
+  {
+    "data": "2026-12-13",
+    "totals": {
+      "Espera": 40,
+      "CNPJ": 13,
+      "IM": 36,
+      "CRM": 172
+    },
+    "sem_atualizacao": {
+      "Espera": 44,
+      "CNPJ": 7,
+      "IM": 35,
+      "CRM": 170
+    },
+    "atrasados": {
+      "CNPJ": 5,
+      "IM": 16
+    },
+    "necessitam_acao": {
+      "CNPJ": 0,
+      "IM": 11
+    }
   }
 ]
